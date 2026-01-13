@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIBLIOTHÈQUE IT ACCESSIBLES À TOUS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+    
+    
+
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-book-open text-blue-500 text-2xl"></i>
+                <h1 class="text-xl font-bold text-blue-800">BIBLIOTHÈQUE IT ACCESSIBLES À TOUS</h1>
+            </div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#" class="text-blue-600 font-medium hover:text-blue-800">Accueil</a>
+                <a href="#categories" class="text-gray-600 hover:text-blue-600">Catégories</a>
+                <a href="#documents" class="text-gray-600 hover:text-blue-600">Documents</a>
+                <a href="#teacher" class="text-gray-600 hover:text-blue-600">Espace Enseignant</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600">Contact</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-sm font-medium transition">
+                    <i class="fas fa-sign-in-alt mr-2"></i>Connexion
+                </button>
+                <button class="md:hidden text-gray-600">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- À Propos Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" 
+                         alt="Étudiants en informatique" 
+                         class="rounded-xl shadow-lg w-full h-auto">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-blue-900 mb-6">À propos de notre bibliothèque</h2>
+                    <p class="text-gray-700 mb-4">
+                        La BIBLIOTHÈQUE IT ACCESSIBLE À TOUS est une plateforme dédiée aux étudiants des filières de l'Institue National Supérieur de Technologie Industriel, offrant un accès centralisé à toutes les ressources pédagogiques nécessaires à leur réussite académique.
+                    </p>
+                    <p class="text-gray-700 mb-6">
+                        Etudiants en informatique et télécommunication promotion 2024, notre mission est de démocratiser l'accès aux connaissances et de faciliter le partage des ressources entre enseignants et étudiants.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <i class="fas fa-book text-blue-600 text-2xl mb-2"></i>
+                            <h3 class="font-semibold text-gray-800">500+ Documents</h3>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <i class="fas fa-users text-blue-600 text-2xl mb-2"></i>
+                            <h3 class="font-semibold text-gray-800">2000+ Étudiants</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-blue-900 mb-12">Ce que disent nos utilisateurs</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Jean Dupont</h4>
+                            <p class="text-sm text-gray-500">Étudiant en L3 Génie civil</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">
+                        "Cette bibliothèque m'a sauvé la vie pendant mes révisions. Tous les cours et annales sont bien organisés et faciles à trouver."
+                    </p>
+                    <div class="flex mt-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Mourchid Folarin</h4>
+                            <p class="text-sm text-gray-500">Étudiante en L2 Informatique et télécommunication</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">
+                        "En tant que responsable, je recommande cette plateforme à tous mes camarades. Le système de recherche est très efficace."
+                    </p>
+                    <div class="flex mt-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-user-tie text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Prof. Martin</h4>
+                            <p class="text-sm text-gray-500">Enseignant en Informatique(IT/EE)</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">
+                        "Plateforme intuitive pour partager mes cours. Mes étudiants ont maintenant un accès permanent aux ressources."
+                    </p>
+                    <div class="flex mt-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Banner -->
+    <section class="hero-gradient py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-blue-900 mb-6">Bienvenue sur votre bibliothèque numérique</h1>
+                <p class="text-lg text-gray-700 mb-8">Accédez à tous les ressources pédagogiques pour les filières Informatique et Télécommunications, ainsi que pour les autres spécialités de l'école.</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium text-lg transition flex items-center justify-center">
+                        <i class="fas fa-book-reader mr-2"></i> Accéder aux cours
+                    </button>
+                    <button class="bg-white hover:bg-gray-100 text-blue-600 px-6 py-3 rounded-lg font-medium text-lg transition border border-blue-200 flex items-center justify-center">
+                        <i class="fas fa-search mr-2"></i> Rechercher
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="py-8 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="search-box bg-white p-4 rounded-xl border border-gray-200">
+                    <div class="flex flex-col md:flex-row gap-2">
+                        <input type="text" placeholder="Rechercher un cours, document, projet..." class="flex-grow px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <select class="px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-600">
+                            <option>Toutes catégories</option>
+                            <option>Cours</option>
+                            <option>Devoirs</option>
+                            <option>Examens</option>
+                            <option>Projets</option>
+                            <option>Autres</option>
+                        </select>
+                        <select class="px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-600">
+                            <option>Toutes filières</option>
+                            <option>Génie Electrique et Informatique</option>
+                            <option>Génie Energétique</option>
+                            <option>Génie Civil</option>
+                            <option>Maintenance Des Systèmes</option>
+                            <option>Génie Mécanique et productique</option>
+                            <option>Autres</option>
+                        </select>
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition">
+                            <i class="fas fa-search mr-2"></i> Rechercher
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-blue-900 mb-12">Catégories de documents</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Cours -->
+                <div class="category-card bg-white rounded-xl overflow-hidden shadow-md transition duration-300">
+                    <div class="bg-blue-100 p-6 flex justify-center">
+                        <i class="fas fa-book text-blue-600 text-5xl"></i>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Cours</h3>
+                        <p class="text-gray-600 mb-4">Documents de cours complets pour toutes les matières</p>
+                        <button class="text-blue-600 hover:text-blue-800 font-medium">
+                            Voir les cours <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Devoirs -->
+                <div class="category-card bg-white rounded-xl overflow-hidden shadow-md transition duration-300">
+                    <div class="bg-blue-100 p-6 flex justify-center">
+                        <i class="fas fa-tasks text-blue-600 text-5xl"></i>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Devoirs</h3>
+                        <p class="text-gray-600 mb-4">Sujets et corrigés des devoirs surveillés</p>
+                        <button class="text-blue-600 hover:text-blue-800 font-medium">
+                            Voir les devoirs <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Examens -->
+                <div class="category-card bg-white rounded-xl overflow-hidden shadow-md transition duration-300">
+                    <div class="bg-blue-100 p-6 flex justify-center">
+                        <i class="fas fa-file-alt text-blue-600 text-5xl"></i>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Examens</h3>
+                        <p class="text-gray-600 mb-4">Annales et sujets d'examens des années précédentes</p>
+                        <button class="text-blue-600 hover:text-blue-800 font-medium">
+                            Voir les examens <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Projets -->
+                <div class="category-card bg-white rounded-xl overflow-hidden shadow-md transition duration-300">
+                    <div class="bg-blue-100 p-6 flex justify-center">
+                        <i class="fas fa-project-diagram text-blue-600 text-5xl"></i>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Projets</h3>
+                        <p class="text-gray-600 mb-4">Projets étudiants et travaux pratiques</p>
+                        <button class="text-blue-600 hover:text-blue-800 font-medium">
+                            Voir les projets <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documents Section avec filtres améliorés -->
+    <section id="documents" class="py-12 bg-white">
+        <!-- PHP Integration Note -->
+        <?php /*
+        // Example PHP code for future integration
+        $matieres = array("Algorithmique", "Réseaux", "Programmation", "Base de données", "Systèmes");
+        $niveaux = array("L1", "L2", "L3","M1","M2");
+        */ ?>
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-3xl font-bold text-blue-900">Documents récents</h2>
+                <div class="flex space-x-2">
+                    <button class="px-4 py-2 bg-blue-100 text-blue-600 rounded-md hover:bg-blue-200 transition">
+                        <i class="fas fa-filter mr-2"></i>Filtrer
+                    </button>
+                    <button class="px-4 py-2 bg-blue-100 text-blue-600 rounded-md hover:bg-blue-200 transition">
+                        <i class="fas fa-sort mr-2"></i>Trier
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Filtres améliorés -->
+            <div class="bg-gray-50 p-4 rounded-lg mb-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Matière</label>
+                        <select class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                            <option>Toutes les matières</option>
+                            <option>Algorithmique</option>
+                            <option>Réseaux</option>
+                            <option>Programmation</option>
+                            <option>Base de données</option>
+                            <option>Systèmes</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Niveau</label>
+                        <select class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                            <option>Tous niveaux</option>
+                            <option>L1</option>
+                            <option>L2</option>
+                            <option>L3</option>
+                            <option>M1</option>
+                            <option>M2</option>
+
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Type</label>
+                        <select class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                            <option>Tous types</option>
+                            <option>Cours</option>
+                            <option>Devoir</option>
+                            <option>TD</option>
+                            <option>TP</option>
+                            <option>Examen</option>
+                            <option>Projet</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Document 1 -->
+                <div class="document-card bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-md">
+                    <div class="p-5">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <i class="fas fa-file-pdf text-blue-600 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-gray-800 mb-1">Algorithmique avancée</h3>
+                                <p class="text-sm text-gray-500 mb-2">Cours complet - 2023/2024</p>
+                                <div class="flex flex-wrap gap-2 mb-3">
+                                    <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Informatique</span>
+                                    <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">L3</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mt-4 pt-3 border-t border-gray-100">
+                            <span class="text-sm text-gray-500"><i class="far fa-calendar mr-1"></i> 15/10/2023</span>
+                            <div class="flex space-x-2">
+                                <button class="text-blue-600 hover:text-blue-800">
+                                    <i class="far fa-eye"></i>
+                                </button>
+                                <button class="text-blue-600 hover:text-blue-800">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Document 2 -->
+                <div class="document-card bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-md">
+                    <div class="p-5">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <i class="fas fa-file-word text-blue-600 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-gray-800 mb-1">Réseaux sans fil</h3>
+                                <p class="text-sm text-gray-500 mb-2">Devoir surveillé - Correction</p>
+                                <div class="flex flex-wrap gap-2 mb-3">
+                                    <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Télécoms</span>
+                                    <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">M2</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mt-4 pt-3 border-t border-gray-100">
+                            <span class="text-sm text-gray-500"><i class="far fa-calendar mr-1"></i> 08/11/2023</span>
+                            <div class="flex space-x-2">
+                                <button class="text-blue-600 hover:text-blue-800">
+                                    <i class="far fa-eye"></i>
+                                </button>
+                                <button class="text-blue-600 hover:text-blue-800">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Document 3 -->
+                <div class="document-card bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-md">
+                    <div class="p-5">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <i class="fas fa-file-powerpoint text-blue-600 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-gray-800 mb-1">Systèmes embarqués</h3>
+                                <p class="text-sm text-gray-500 mb-2">Présentation TP</p>
+                                <div class="flex flex-wrap gap-2 mb-3">
+                                    <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Informatique</span>
+                                    <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">L2</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mt-4 pt-3 border-t border-gray-100">
+                            <span class="text-sm text-gray-500"><i class="far fa-calendar mr-1"></i> 22/10/2023</span>
+                            <div class="flex space-x-2">
+                                <button class="text-blue-600 hover:text-blue-800">
+                                    <i class="far fa-eye"></i>
+                                </button>
+                                <button class="text-blue-600 hover:text-blue-800">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-10">
+                <button class="bg-white border border-blue-600 text-blue-600 hover:bg-blue-50 px-6 py-3 rounded-lg font-medium transition">
+                    <i class="fas fa-plus-circle mr-2"></i> Voir plus de documents
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teacher Upload Section -->
+    <section id="teacher" class="teacher-upload py-12">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/2 bg-blue-600 p-8 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <i class="fas fa-chalkboard-teacher text-5xl mb-4"></i>
+                            <h3 class="text-2xl font-bold mb-2">Espace Enseignant</h3>
+                            <p class="opacity-90">Partagez vos ressources pédagogiques avec les étudiants</p>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 p-8">
+                        <h2 class="text-2xl font-bold text-gray-800 mb-6">Ajouter un document</h2>
+                        <form action = "traitement_document.php" method ="POST" enctype="multipart/form-data">
+                            <div class="mb-4">
+                                <label class="block text-gray-700 text-sm font-medium mb-2" for="doc-title">Titre du document</label>
+                                <input type="text" id="doc-title" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" name = "doc_title" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 text-sm font-medium mb-2" for="doc-type">Type de document</label>
+                                <select id="doc-type" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" name = "doc_type" required>
+                                    <option value="Cours">Cours</option>
+                                    <option value="Devoir">Devoir</option>
+                                    <option value="Examen">Examen</option>
+                                    <option value="TD">TD</option>
+                                    <option value="TP">TP</option>
+                                    <option value="Projet">Projet</option>
+                                    <option>Autre</option>
+                                </select>
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 text-sm font-medium mb-2" for="doc-field">Filière</label>
+                                <select id="doc-field" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" name = "doc_field" required>
+                                    
+                                    <option value="Génie Electrique et Informatique">Génie Electrique et Informatique</option>
+                                    <option value="Génie Energétique">Génie Energétique</option>
+                                    <option value="Génie Civil">Génie Civil</option>
+                                    <option value="Maintenance Des Systèmes">Maintenance Des Systèmes</option>
+                                    <option Génie Mécanique et productique>Génie Mécanique et productique</option>
+                                    <option>Autres</option>
+                                </select>
+                            </div>
+                             <div class="mb-4">
+                                <label class="block text-gray-700 text-sm font-medium mb-2" for="niveau">Niveau</label>
+                                <select id="niveau" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" name = "niveau" required>
+                                    
+                                    <option value="L1">L1</option>
+                                    <option value="L2">L2</option>
+                                    <option value="L3">L3</option>
+                                    <option value="M1">M1</option>
+                                    <option value="M2">M2</option>
+                                
+                                </select>
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 text-sm font-medium mb-2" for="doc-file">Fichier</label>
+                                <div class="border-2 border-dashed border-gray-300 rounded-lg p-4 text-center">
+                                    <i class="fas fa-cloud-upload-alt text-3xl text-gray-400 mb-2"></i>
+                                    <p class="text-gray-500 mb-2">Glissez-déposez votre fichier ici ou</p>
+                                    <button type="button" class="bg-blue-100 text-blue-600 px-4 py-2 rounded-lg hover:bg-blue-200 transition">
+                                        Parcourir
+                                    </button>
+                                </div>
+                            </div>
+                            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-medium transition">
+                                <i class="fas fa-upload mr-2"></i> Publier le document
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-blue-900 mb-12">Contactez-nous</h2>
+            
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Envoyez-nous un message</h3>
+                    <form>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 text-sm font-medium mb-2" for="name">Nom complet</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 text-sm font-medium mb-2" for="email">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 text-sm font-medium mb-2" for="subject">Sujet</label>
+                            <input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 text-sm font-medium mb-2" for="message">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                        </div>
+                        <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition">
+                            <i class="fas fa-paper-plane mr-2"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Informations de contact</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <i class="fas fa-map-marker-alt text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Adresse</h4>
+                                <p class="text-gray-600">Institue National Supérieur de Technologie Industriel, Lokossa, Bénin</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <i class="fas fa-envelope text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Email</h4>
+                                <p class="text-gray-600">agossouezeckieltadagbe@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <i class="fas fa-phone-alt text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Téléphone</h4>
+                                <p class="text-gray-600">+229 0159042418</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="font-medium text-gray-800 mb-4">Suivez-nous</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-blue-100 text-blue-600 p-3 rounded-full hover:bg-blue-200 transition">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            
+                            <a href="#" class="bg-blue-100 text-blue-600 p-3 rounded-full hover:bg-blue-200 transition">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="bg-blue-100 text-blue-600 p-3 rounded-full hover:bg-blue-200 transition">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer avec préparation PHP -->
+    <footer class="bg-blue-900 text-white py-8">
+        <?php /*
+        // Example PHP variables for footer
+        $current_year = date("Y");
+        $contact_email = "agossouezeckieltadabe@gmail.com";
+        */ ?>
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-book-open mr-2"></i> BIBLIOTHÈQUE IT
+                    </h3>
+                    <p class="text-blue-200">Ressources pédagogiques accessibles à tous les étudiants de l'école, avec un accent sur les filières Informatique et Télécommunications.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Liens rapides</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-blue-200 hover:text-white transition">Accueil</a></li>
+                        <li><a href="#categories" class="text-blue-200 hover:text-white transition">Catégories</a></li>
+                        <li><a href="#documents" class="text-blue-200 hover:text-white transition">Documents</a></li>
+                        <li><a href="#teacher" class="text-blue-200 hover:text-white transition">Espace Enseignant</a></li>
+                        <li><a href="#contact" class="text-blue-200 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Catégories</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-blue-200 hover:text-white transition">Cours</a></li>
+                        <li><a href="#" class="text-blue-200 hover:text-white transition">Devoirs</a></li>
+                        <li><a href="#" class="text-blue-200 hover:text-white transition">Examens</a></li>
+                        <li><a href="#" class="text-blue-200 hover:text-white transition">Projets</a></li>
+                        <li><a href="#" class="text-blue-200 hover:text-white transition">Autres ressources</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Newsletter</h4>
+                    <p class="text-blue-200 mb-4">Abonnez-vous pour recevoir les dernières mises à jour.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Votre email" class="px-4 py-2 rounded-l-lg focus:outline-none text-gray-800 w-full">
+                        <button class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-r-lg transition">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-blue-800 mt-8 pt-6 text-center text-blue-300">
+                <p>&copy; 2025 BIBLIOTHÈQUE IT ACCESSIBLES À TOUS. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu (hidden by default) -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-50 hidden">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center mb-8">
+                <h1 class="text-xl font-bold text-blue-800 flex items-center">
+                    <i class="fas fa-book-open text-blue-500 mr-2"></i> BIBLIOTHÈQUE IT
+                </h1>
+                <button id="close-menu" class="text-gray-600">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+            <nav class="space-y-4">
+                <a href="#" class="block text-blue-600 font-medium py-2 border-b border-gray-100">Accueil</a>
+                <a href="#categories" class="block text-gray-600 py-2 border-b border-gray-100">Catégories</a>
+                <a href="#documents" class="block text-gray-600 py-2 border-b border-gray-100">Documents</a>
+                <a href="#teacher" class="block text-gray-600 py-2 border-b border-gray-100">Espace Enseignant</a>
+                <a href="#contact" class="block text-gray-600 py-2 border-b border-gray-100">Contact</a>
+            </nav>
+            <div class="mt-8">
+                <button class="w-full bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-md font-medium transition mb-4">
+                    <i class="fas fa-sign-in-alt mr-2"></i>Connexion
+                </button>
+                <button class="w-full bg-white border border-blue-600 text-blue-600 hover:bg-blue-50 px-4 py-3 rounded-md font-medium transition">
+                    <i class="fas fa-user-plus mr-2"></i>Inscription
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <scrip src="app.js"></script>
+
+
+
+  
+</body>
+</html>

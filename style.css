@@ -1,0 +1,20 @@
+ .hero-gradient {
+            background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+        }
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .document-card {
+            transition: all 0.3s ease;
+        }
+        .document-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .search-box {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        .teacher-upload {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        }
